@@ -362,12 +362,10 @@ export default function Portfolio() {
       {/* Contact */}
       <section id="contact" className="px-6 md:px-12 py-16 md:py-20 max-w-lg">
         <h2 className="font-bold" style={{ fontSize: "1.5rem" }}>
-          Contact
+          Contact Form
         </h2>
         <p className="text-sm mt-3" style={{ color: C.muted, lineHeight: 1.6 }}>
-          Fill this in and it'll land straight in your inbox — no backend
-          required (see the TODO near the top of the file to connect your own
-          Formspree endpoint).
+          Fill this form to reach out to me in few seconds.
         </p>
         <form onSubmit={handleSubmit} className="flex flex-col gap-4 mt-6">
           <input
