@@ -20,7 +20,7 @@ const PROFILE = {
   subtitle: "Software Engineering Student",
   bio: "Frontend developer and Software Engineering student, focused on building clean, responsive interfaces with React and Tailwind CSS. I also have foundational experience with Python, PHP, MySQL, and C from my coursework. Currently looking for an internship or junior frontend role where I can keep growing on a real team.",
   location: "Kigali, Rwanda",
-  resumeUrl: "https://drive.google.com/file/d/10K6LTCq_NJ6qUGUQngu6zsR4oUQsocQV/view?usp=sharing", // TODO: link to your resume PDF
+  resumeUrl: "https://drive.google.com/file/d/1KWDKIiF8yyw2-Mmy1mVUu4Fr8Z_edfx1/view?usp=sharing"// TODO: link to your resume PDF
 };
 
 const SOCIAL = {
